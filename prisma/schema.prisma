@@ -8,8 +8,26 @@ datasource db {
 }
 
 model Project {
-  id          Int      @id @default(autoincrement())
-  title       String
-  description String
-  image       String
+  id           Int      @id @default(autoincrement())
+  title        String
+  description  String
+  image        String
+  technologies String[]
+  liveUrl      String   @default("")
+  githubUrl    String   @default("")
+  category     String   @default("Frontend")
+  createdAt    DateTime @default(now())
+}
+
+model ContactSubmission {
+  id        Int      @id @default(autoincrement())
+  name      String
+  phone     String
+  email     String?
+  service   String?
+  message   String?
+  userAgent String?
+  ip        String?
+  referrer  String?
+  createdAt DateTime @default(now())
 }

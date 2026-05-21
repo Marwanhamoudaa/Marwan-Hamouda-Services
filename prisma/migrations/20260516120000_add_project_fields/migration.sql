@@ -1,0 +1,6 @@
+-- AlterTable
+ALTER TABLE "Project" ADD COLUMN     "technologies" TEXT[] DEFAULT ARRAY[]::TEXT[],
+ADD COLUMN     "liveUrl" TEXT NOT NULL DEFAULT '',
+ADD COLUMN     "githubUrl" TEXT NOT NULL DEFAULT '',
+ADD COLUMN     "category" TEXT NOT NULL DEFAULT 'Frontend',
+ADD COLUMN     "createdAt" TIMESTAMP(3) NOT NULL DEFAULT CURRENT_TIMESTAMP;
